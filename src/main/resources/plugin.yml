@@ -1,0 +1,17 @@
+name: RandomNicks
+version: '${project.version}'
+main: me.randomnicks.RandomNicks
+api-version: '1.21'
+description: Randomiza os nicks dos jogadores (estilo Unstable SMP)
+commands:
+  randomnicks:
+    description: Gerencia os nicks aleatorios
+    usage: /randomnicks <reroll|reveal|who|reload>
+    aliases: [rn]
+permissions:
+  randomnicks.admin:
+    description: Permite usar os comandos de admin
+    default: op
+  randomnicks.see:
+    description: Ve os nicks reais no chat/tab
+    default: op

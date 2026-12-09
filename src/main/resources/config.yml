@@ -1,0 +1,12 @@
+# Sortear um nick novo toda vez que o jogador entrar?
+reroll-on-join: true
+# Esconder o nick real acima da cabeca e mostrar o nick aleatorio
+show-nametag: true
+# Mensagens de entrada/saida usando o nick aleatorio
+join-message: "<yellow>{nick} entrou no jogo"
+quit-message: "<yellow>{nick} saiu do jogo"
+# Jogadores com randomnicks.see veem o nick real entre parenteses no chat
+admins-see-real: true
+# Listas usadas para gerar os nicks (Adjetivo + Substantivo + numero)
+adjectives: [Sombrio, Veloz, Louco, Quieto, Feroz, Azul, Dourado, Gelado, Bravo, Sutil, Rapido, Tenso, Ninja, Epico, Caotico, Mistico]
+nouns: [Lobo, Corvo, Tigre, Fantasma, Dragao, Urso, Falcao, Gato, Raposa, Golem, Zumbi, Creeper, Aranha, Fenix, Samurai, Mago]
